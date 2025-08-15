@@ -1,13 +1,12 @@
-import logo from './logo.svg';
 import './App.css';
 
 function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
+        < h1 className="App-logo" alt="logo" >&#128048;</h1>
         <p>
-          Edit <code>src/App.js</code> and save to reload.
+          Bunny man inc.
         </p>
         <a
           className="App-link"
